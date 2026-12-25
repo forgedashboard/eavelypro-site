@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /founding
+Disallow: /founding/
+
+Sitemap: https://eavelypro.com/sitemap.xml
