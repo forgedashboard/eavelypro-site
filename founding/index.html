@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EavelyPro Founding-10 Roofing Partners</title>
+<meta name="description" content="Private invite for Founding-10 Roofing Partners: 60-day free trial, then $199/mo flat lifetime Premier access to EavelyPro.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="googlebot" content="noindex, nofollow">
+<meta property="og:title" content="EavelyPro Founding-10 Roofing Partners">
+<meta property="og:description" content="60-day free trial, then $199/mo flat lifetime Premier. Only 10 spots.">
+<meta property="og:image" content="https://eavelypro.com/eavelypro-icon-192.png">
+<meta property="og:url" content="https://eavelypro.com/founding">
+<meta name="theme-color" content="#060608">
+<link rel="canonical" href="https://eavelypro.com/founding">
+<link rel="icon" type="image/png" href="/eavelypro-icon-32.png">
+<link rel="apple-touch-icon" href="/eavelypro-icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;0,900;1,300;1,400&display=swap" rel="stylesheet">
+
+<!--
+  ============================================================
+  STRIPE CHECKOUT LINK
+  Live Founding Premier Payment Link for the 60-day free trial,
+  then $199/mo flat lifetime. Every "Claim Your Founding Spot"
+  and "Start 60-Day Free Trial" button uses this URL.
+  ============================================================
+-->
+<script>
+  var STRIPE_FOUNDING_CHECKOUT_URL = "https://buy.stripe.com/3cI3cvfakaob0wb0tO2Nq00";
+</script>
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --black:#060608;
+  --void:#0a0a0d;
+  --dark:#101014;
+  --panel:#141418;
+  --border:rgba(255,255,255,0.06);
+  --border-bright:rgba(255,255,255,0.12);
+  --muted:#555;
+  --dim:#888;
+  --mid:#aaa;
+  --light:#ddd;
+  --white:#f0f0f0;
+  --orange:#f97316;
+  --orange-hot:#ff6a00;
+  --orange-glow:rgba(249,115,22,0.18);
+  --orange-border:rgba(249,115,22,0.35);
+}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Barlow',sans-serif;
+  background:var(--black);
+  color:var(--white);
+  overflow-x:hidden;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:'';
+  position:fixed;inset:0;z-index:0;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+  pointer-events:none;opacity:0.4;
+}
+img,video{max-width:100%;display:block}
+a{color:var(--orange)}
+
+/* NAV */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:200;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:0 20px;height:64px;
+  background:rgba(6,6,8,0.8);
+  backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);
+  border-bottom:1px solid var(--border);
+}
+.nav-logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.nav-logo img{width:36px;height:36px;border-radius:50%;filter:drop-shadow(0 0 12px rgba(249,115,22,0.5))}
+.nav-wordmark{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:2px;color:var(--white)}
+.nav-wordmark em{color:var(--orange);font-style:normal}
+.nav-right{display:flex;align-items:center;gap:20px}
+.nav-links{display:none;gap:28px;list-style:none}
+.nav-links a{font-size:13px;font-weight:500;color:var(--dim);text-decoration:none;letter-spacing:0.3px;transition:color .2s}
+.nav-links a:hover{color:var(--white)}
+.nav-cta{
+  background:var(--orange);color:#000;
+  font-size:13px;font-weight:700;
+  padding:9px 16px;border-radius:6px;
+  text-decoration:none;letter-spacing:0.3px;white-space:nowrap;
+  transition:background .2s,transform .1s;
+}
+.nav-cta:hover{background:#ff6a00;transform:translateY(-1px)}
+
+/* BUTTONS */
+.cta-big{
+  display:inline-flex;align-items:center;justify-content:center;
+  background:var(--orange);color:#000;
+  font-family:'Barlow',sans-serif;
+  font-size:16px;font-weight:800;
+  padding:16px 32px;border:none;border-radius:4px;
+  cursor:pointer;text-decoration:none;letter-spacing:.5px;
+  transition:background .2s,transform .15s,box-shadow .2s;
+  box-shadow:0 0 40px rgba(249,115,22,0.3);
+  width:100%;
+}
+.cta-big:hover{background:#ff6a00;transform:translateY(-2px);box-shadow:0 0 60px rgba(249,115,22,0.45)}
+.cta-ghost{
+  display:inline-flex;align-items:center;justify-content:center;
+  background:transparent;color:var(--light);
+  font-size:15px;font-weight:500;
+  padding:15px 28px;
+  border:1px solid var(--border-bright);
+  border-radius:4px;text-decoration:none;
+  transition:border-color .2s,color .2s;
+  width:100%;
+}
+.cta-ghost:hover{border-color:rgba(255,255,255,0.3);color:var(--white)}
+.cta-note{font-size:13px;color:var(--dim);font-weight:400;margin-top:14px}
+.cta-note strong{color:var(--light);font-weight:600}
+
+/* HERO */
+.hero{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;
+  padding:112px 20px 64px;
+  position:relative;overflow:hidden;
+}
+.hero-bg-rings{position:absolute;top:40%;left:50%;transform:translate(-50%,-50%);width:900px;height:900px;pointer-events:none}
+.ring{position:absolute;border-radius:50%;border:1px solid rgba(249,115,22,0.07);top:50%;left:50%;transform:translate(-50%,-50%)}
+.ring-1{width:300px;height:300px;border-color:rgba(249,115,22,0.14)}
+.ring-2{width:500px;height:500px}
+.ring-3{width:700px;height:700px;border-color:rgba(249,115,22,0.04)}
+.ring-4{width:900px;height:900px;border-color:rgba(249,115,22,0.02)}
+.hero-center-glow{
+  position:absolute;top:40%;left:50%;transform:translate(-50%,-50%);
+  width:600px;height:400px;
+  background:radial-gradient(ellipse,rgba(249,115,22,0.14) 0%,transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.02) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,0.02) 1px,transparent 1px);
+  background-size:80px 80px;pointer-events:none;
+  mask-image:radial-gradient(ellipse 70% 55% at 50% 40%,black 0%,transparent 100%);
+  -webkit-mask-image:radial-gradient(ellipse 70% 55% at 50% 40%,black 0%,transparent 100%);
+}
+.hero-eyebrow{
+  display:inline-flex;white-space:nowrap;align-items:center;gap:8px;
+  border:1px solid var(--orange-border);
+  background:rgba(249,115,22,0.07);
+  color:var(--orange);
+  font-size:11px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;
+  padding:7px 18px;border-radius:2px;margin-bottom:28px;
+  position:relative;z-index:1;
+}
+.eyebrow-dot{width:5px;height:5px;border-radius:50%;background:var(--orange);animation:blink 2s ease infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+.hero-h1{
+  font-family:'Bebas Neue',sans-serif;
+  font-size:clamp(56px,13vw,120px);
+  line-height:.9;letter-spacing:2px;
+  position:relative;z-index:1;margin-bottom:20px;
+}
+.hero-h1 .line-orange{color:var(--orange);display:block;text-shadow:0 0 80px rgba(249,115,22,0.4)}
+.hero-sub{
+  font-size:18px;font-weight:300;color:var(--mid);
+  max-width:600px;line-height:1.6;margin-bottom:32px;
+  position:relative;z-index:1;
+}
+.hero-sub strong{color:var(--white);font-weight:600}
+.hero-ctas{display:flex;flex-direction:column;gap:12px;width:100%;max-width:420px;position:relative;z-index:1}
+.hero-proof{
+  display:grid;grid-template-columns:1fr 1fr;gap:1px;
+  width:100%;max-width:760px;margin-top:48px;
+  border:1px solid var(--border);border-radius:8px;overflow:hidden;
+  background:var(--border);
+  position:relative;z-index:1;
+}
+.proof-stat{background:rgba(10,10,13,0.7);padding:18px 12px}
+.proof-num{font-family:'Bebas Neue',sans-serif;font-size:34px;letter-spacing:1px;color:var(--orange);line-height:1}
+.proof-label{font-size:12px;color:var(--dim);margin-top:4px;letter-spacing:.3px}
+
+/* SECTIONS */
+section.block{padding:72px 20px;position:relative;z-index:1}
+section.alt{background:var(--void);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.inner{max-width:1080px;margin:0 auto}
+.section-head{text-align:center;margin-bottom:40px}
+.section-label{font-size:10px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--orange);margin-bottom:14px;display:block}
+.section-h{font-family:'Bebas Neue',sans-serif;font-size:clamp(42px,8vw,72px);line-height:.95;letter-spacing:1px;margin-bottom:16px}
+.section-sub{font-size:16px;font-weight:300;color:var(--dim);max-width:560px;margin:0 auto;line-height:1.7}
+
+/* OFFER */
+.offer-card{
+  max-width:620px;margin:0 auto;
+  background:linear-gradient(145deg,rgba(249,115,22,0.08),var(--panel));
+  border:1px solid var(--orange-border);
+  border-radius:8px;padding:44px 24px 32px;
+  position:relative;text-align:center;
+  box-shadow:0 0 60px rgba(249,115,22,0.08);
+}
+.offer-badge{
+  position:absolute;top:-13px;left:50%;transform:translateX(-50%);
+  background:var(--orange);color:#000;
+  font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase;
+  padding:5px 16px;border-radius:2px;white-space:nowrap;
+}
+.offer-name{font-family:'Bebas Neue',sans-serif;font-size:30px;letter-spacing:2px;margin-bottom:6px}
+.offer-trial{font-size:17px;color:var(--light);font-weight:500}
+.offer-then{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--dim);margin-top:18px}
+.offer-price{font-family:'Bebas Neue',sans-serif;font-size:96px;line-height:1;letter-spacing:1px;color:var(--white)}
+.offer-price sup{font-size:40px;vertical-align:super;color:var(--orange)}
+.offer-price small{font-family:'Barlow',sans-serif;font-size:18px;font-weight:500;color:var(--dim);letter-spacing:0}
+.offer-compare{font-size:15px;color:var(--mid);margin-top:6px}
+.offer-compare s{color:var(--dim)}
+.offer-save{
+  display:inline-block;margin-top:12px;
+  border:1px solid var(--orange-border);background:rgba(249,115,22,0.07);color:var(--orange);
+  font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;
+  padding:5px 12px;border-radius:2px;
+}
+.offer-list{list-style:none;text-align:left;margin:28px auto 28px;max-width:420px;display:flex;flex-direction:column;gap:12px}
+.offer-list li{display:flex;gap:12px;align-items:flex-start;font-size:16px;color:var(--light);font-weight:400}
+.check{
+  flex-shrink:0;width:20px;height:20px;border-radius:50%;margin-top:3px;
+  background:rgba(249,115,22,0.14);color:var(--orange);
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:800;
+}
+.offer-fine{font-size:13px;color:var(--dim);margin-top:14px}
+
+/* VIDEO */
+.video-wrap{display:flex;flex-direction:column;align-items:center}
+.video-frame{
+  position:relative;
+  width:100%;max-width:340px;
+  aspect-ratio:9/16;
+  border-radius:14px;overflow:hidden;
+  border:1px solid var(--orange-border);
+  background:#000;
+  box-shadow:0 0 60px rgba(249,115,22,0.18);
+}
+.video-frame video{width:100%;height:100%;object-fit:cover;background:#000}
+.video-fallback{
+  position:absolute;inset:0;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
+  text-align:center;padding:24px;
+  background:
+    linear-gradient(rgba(6,6,8,0.55),rgba(6,6,8,0.85)),
+    url('/founding/eavelypro-founding-30s-poster.jpg') center/cover no-repeat;
+}
+.video-fallback[hidden]{display:none}
+.play-badge{
+  width:72px;height:72px;border-radius:50%;
+  background:var(--orange);color:#000;
+  display:flex;align-items:center;justify-content:center;
+  font-size:28px;padding-left:5px;
+  box-shadow:0 0 40px rgba(249,115,22,0.45);
+}
+.video-fallback p{font-size:14px;color:var(--light)}
+.video-caption{font-size:13px;color:var(--dim);margin-top:16px;text-align:center}
+
+/* FEATURES */
+.feat-grid{display:grid;grid-template-columns:1fr;gap:12px}
+.feat{
+  background:var(--panel);border:1px solid var(--border);border-radius:8px;
+  padding:20px;display:flex;gap:16px;align-items:flex-start;
+  transition:border-color .25s;
+}
+.feat:hover{border-color:var(--orange-border)}
+.feat-ico{font-size:24px;line-height:1.2}
+.feat h3{font-size:16px;font-weight:700;margin-bottom:4px}
+.feat p{font-size:14px;color:var(--dim);font-weight:300;line-height:1.6}
+
+/* BUILT BY */
+.built{
+  max-width:760px;margin:0 auto;text-align:center;
+  background:var(--panel);border:1px solid var(--border);border-radius:8px;
+  padding:40px 24px;
+}
+.built p{font-size:17px;color:var(--mid);font-weight:300;line-height:1.7}
+.built p strong{color:var(--white);font-weight:600}
+.built-points{display:grid;grid-template-columns:1fr;gap:12px;margin-top:28px;text-align:left}
+.built-point{border-left:2px solid var(--orange);padding:4px 0 4px 14px;font-size:15px;color:var(--light)}
+
+/* STEPS */
+.steps{display:grid;grid-template-columns:1fr;gap:14px;max-width:900px;margin:0 auto}
+.step{background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:24px 20px}
+.step-num{font-family:'Bebas Neue',sans-serif;font-size:40px;color:var(--orange);line-height:1;margin-bottom:8px}
+.step h3{font-size:17px;font-weight:700;margin-bottom:6px}
+.step p{font-size:14px;color:var(--dim);font-weight:300}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;max-width:800px;margin:0 auto}
+.faq-item{border-bottom:1px solid var(--border)}
+.faq-q{
+  width:100%;background:none;border:none;color:var(--white);
+  font-family:'Barlow',sans-serif;font-size:16px;font-weight:500;
+  text-align:left;padding:20px 0;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:16px;
+}
+.faq-q:hover{color:var(--orange)}
+.faq-icon{color:var(--muted);font-size:20px;flex-shrink:0;transition:transform .25s,color .25s;line-height:1}
+.faq-item.open .faq-icon{transform:rotate(45deg);color:var(--orange)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a-inner{padding-bottom:22px;font-size:15px;color:var(--dim);font-weight:300;line-height:1.75}
+.faq-item.open .faq-a{max-height:400px}
+
+/* FINAL */
+.final{text-align:center}
+.final .hero-ctas{margin:28px auto 0}
+
+/* FOOTER */
+footer{padding:48px 20px 110px;border-top:1px solid var(--border);position:relative;z-index:1}
+.footer-inner{max-width:1080px;margin:0 auto;display:flex;flex-direction:column;gap:20px;align-items:center;text-align:center}
+.footer-brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.footer-brand img{width:32px;height:32px;border-radius:50%;filter:drop-shadow(0 0 8px rgba(249,115,22,0.4))}
+.footer-brand-text{font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:2px;color:var(--white)}
+.footer-brand-text em{color:var(--orange);font-style:normal}
+.footer-tagline{font-size:12px;color:var(--muted);font-weight:300;max-width:320px;line-height:1.6}
+.footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:20px}
+.footer-links a{font-size:12px;color:var(--muted);text-decoration:none}
+.footer-links a:hover{color:var(--white)}
+.footer-copy{font-size:12px;color:var(--muted)}
+
+/* STICKY MOBILE CTA */
+.sticky-cta{
+  position:fixed;left:0;right:0;bottom:0;z-index:300;
+  padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+  background:rgba(6,6,8,0.92);
+  backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+  border-top:1px solid var(--border);
+  transform:translateY(110%);transition:transform .25s ease;
+}
+.sticky-cta.show{transform:translateY(0)}
+.sticky-cta .cta-big{padding:14px 20px;font-size:15px}
+
+@media (min-width:720px){
+  nav{padding:0 48px}
+  .nav-links{display:flex}
+  .hero{padding:140px 24px 90px}
+  .hero-sub{font-size:19px}
+  .hero-ctas{flex-direction:row;justify-content:center;max-width:none;width:auto}
+  .cta-big,.cta-ghost{width:auto}
+  .hero-proof{grid-template-columns:repeat(4,1fr)}
+  section.block{padding:110px 24px}
+  .feat-grid{grid-template-columns:repeat(2,1fr);gap:16px}
+  .built-points{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .offer-card{padding:52px 48px 40px}
+  footer{padding-bottom:48px}
+  .sticky-cta{display:none}
+}
+@media (min-width:1000px){
+  .feat-grid{grid-template-columns:repeat(4,1fr)}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="https://eavelypro.com/" class="nav-logo">
+    <img src="/eavelypro-icon-192.png" alt="EavelyPro">
+    <div class="nav-wordmark">EAVELY<em>PRO</em></div>
+  </a>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="#offer">The Offer</a></li>
+      <li><a href="#video">Watch</a></li>
+      <li><a href="#included">What's Included</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a href="https://buy.stripe.com/3cI3cvfakaob0wb0tO2Nq00" class="nav-cta js-checkout">Claim Your Spot</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-bg-rings">
+    <div class="ring ring-1"></div>
+    <div class="ring ring-2"></div>
+    <div class="ring ring-3"></div>
+    <div class="ring ring-4"></div>
+  </div>
+  <div class="hero-center-glow"></div>
+  <div class="hero-grid"></div>
+
+  <div class="hero-eyebrow"><span class="eyebrow-dot"></span>Private Invite: Founding-10</div>
+  <h1 class="hero-h1">10 SPOTS.<br><span class="line-orange">$199 A MONTH. FOR LIFE.</span></h1>
+  <p class="hero-sub">Full Premier access to EavelyPro. <strong>60-day free trial</strong>, then <strong>$199/mo flat, locked for life</strong>. Standard Premier is $299/mo. Built by a licensed Florida roofing contractor. One system instead of a pile of apps.</p>
+  <div class="hero-ctas">
+    <a href="https://buy.stripe.com/3cI3cvfakaob0wb0tO2Nq00" class="cta-big js-checkout">Claim Your Founding Spot</a>
+    <a href="#video" class="cta-ghost">Watch the 30-Second Demo</a>
+  </div>
+  <p class="cta-note" style="position:relative;z-index:1">Cancel anytime during the 60-day trial. <strong>No per-seat fees.</strong></p>
+
+  <div class="hero-proof">
+    <div class="proof-stat"><div class="proof-num">60 DAYS</div><div class="proof-label">Free trial</div></div>
+    <div class="proof-stat"><div class="proof-num">$199/MO</div><div class="proof-label">Flat, locked for life</div></div>
+    <div class="proof-stat"><div class="proof-num">$0</div><div class="proof-label">Measurement reports</div></div>
+    <div class="proof-stat"><div class="proof-num">UNLIMITED</div><div class="proof-label">Users, one flat rate</div></div>
+  </div>
+</header>
+
+<!-- OFFER -->
+<section class="block alt" id="offer">
+  <div class="inner">
+    <div class="section-head">
+      <span class="section-label">The Founding Offer</span>
+      <h2 class="section-h">Lock In Premier.<br>Keep It For Life.</h2>
+      <p class="section-sub">Only 10 roofing companies get this rate. Once the spots are gone, Premier goes back to $299/mo.</p>
+    </div>
+    <div class="offer-card">
+      <div class="offer-badge">Founding-10 Roofing Partners</div>
+      <div class="offer-name">PREMIER, FOUNDING RATE</div>
+      <div class="offer-trial">Start with a 60-day free trial</div>
+      <div class="offer-then">Then</div>
+      <div class="offer-price"><sup>$</sup>199<small>/mo flat</small></div>
+      <div class="offer-compare">Standard Premier: <s>$299/mo</s></div>
+      <div class="offer-save">Save $100/mo, locked for life</div>
+      <ul class="offer-list">
+        <li><span class="check">&#10003;</span><span><strong>60-day free trial.</strong> Twice the standard 30 days.</span></li>
+        <li><span class="check">&#10003;</span><span><strong>$199/mo flat lifetime</strong> Premier access.</span></li>
+        <li><span class="check">&#10003;</span><span><strong>Locked for life.</strong> Your founding rate never goes up.</span></li>
+        <li><span class="check">&#10003;</span><span><strong>Unlimited users.</strong> Your whole crew, office, and subs.</span></li>
+        <li><span class="check">&#10003;</span><span><strong>Cancel anytime</strong> during the 60-day trial.</span></li>
+      </ul>
+      <a href="https://buy.stripe.com/3cI3cvfakaob0wb0tO2Nq00" class="cta-big js-checkout">Start 60-Day Free Trial</a>
+      <p class="offer-fine">Questions? Email <a href="mailto:hello@eavelypro.com">hello@eavelypro.com</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO -->
+<section class="block" id="video">
+  <div class="inner">
+    <div class="section-head">
+      <span class="section-label">See It In 30 Seconds</span>
+      <h2 class="section-h">Stop Patching<br>Together Tools.</h2>
+      <p class="section-sub">One system. Everything it takes to run a roofing company.</p>
+    </div>
+    <div class="video-wrap">
+      <div class="video-frame">
+        <!-- Drop-in slot: replace /founding/eavelypro-founding-30s.mp4 and the poster with the final Founding-10 cut if needed. -->
+        <video id="founding-video" controls playsinline preload="metadata"
+               poster="/founding/eavelypro-founding-30s-poster.jpg"
+               aria-label="EavelyPro 30-second demo video">
+          <source src="/founding/eavelypro-founding-30s.mp4" type="video/mp4">
+        </video>
+        <div class="video-fallback" id="video-fallback" hidden>
+          <div class="play-badge">&#9654;</div>
+          <p>30-second Founding-10 demo coming soon.</p>
+        </div>
+      </div>
+      <p class="video-caption">Tap play. Sound on.</p>
+    </div>
+  </div>
+</section>
+
+<!-- INCLUDED -->
+<section class="block alt" id="included">
+  <div class="inner">
+    <div class="section-head">
+      <span class="section-label">What's Included</span>
+      <h2 class="section-h">Everything In Premier.</h2>
+      <p class="section-sub">Not a CRM. An OS. Every module connects, so a signed estimate moves the job forward on its own.</p>
+    </div>
+    <div class="feat-grid">
+      <div class="feat"><div class="feat-ico">&#9889;</div><div><h3>Lead Management</h3><p>Capture leads and assign them before they go cold.</p></div></div>
+      <div class="feat"><div class="feat-ico">&#128208;</div><div><h3>Roof Measurement</h3><p>Draw on satellite imagery. Squares, ridges, and eaves calculate automatically. $0 per report.</p></div></div>
+      <div class="feat"><div class="feat-ico">&#128203;</div><div><h3>Estimates &amp; Contracts</h3><p>Build estimates from templates and send them out fast.</p></div></div>
+      <div class="feat"><div class="feat-ico">&#9997;&#65039;</div><div><h3>Digital Signatures</h3><p>Homeowners sign from their phone. No printing, no scanning.</p></div></div>
+      <div class="feat"><div class="feat-ico">&#128176;</div><div><h3>Invoicing</h3><p>Invoices built automatically from the signed estimate.</p></div></div>
+      <div class="feat"><div class="feat-ico">&#128248;</div><div><h3>Photo Management</h3><p>Job photos tagged, attached, and ready for the estimate packet.</p></div></div>
+      <div class="feat"><div class="feat-ico">&#127959;&#65039;</div><div><h3>Work Orders &amp; Materials</h3><p>Dispatch crews and subs, track material orders and delivery.</p></div></div>
+      <div class="feat"><div class="feat-ico">&#128197;</div><div><h3>Scheduling</h3><p>Crews and appointments on one calendar.</p></div></div>
+      <div class="feat"><div class="feat-ico">&#128202;</div><div><h3>Project Pipeline</h3><p>Every job's stage in one view. It advances on key actions.</p></div></div>
+      <div class="feat"><div class="feat-ico">&#128101;</div><div><h3>Team Management</h3><p>Unlimited users. Add your whole crew without the bill going up.</p></div></div>
+      <div class="feat"><div class="feat-ico">&#127970;</div><div><h3>Multi-Brand / Multi-Location</h3><p>Run more than one roofing company from one dashboard.</p></div></div>
+      <div class="feat"><div class="feat-ico">&#129302;</div><div><h3>Evie, Your Assistant</h3><p>Ask about jobs, unpaid invoices, or this week's schedule, in English or Spanish.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BUILT BY -->
+<section class="block" id="built">
+  <div class="inner">
+    <div class="built">
+      <span class="section-label">Built By A Roofer</span>
+      <h2 class="section-h">Made For The Field,<br>Not The Boardroom.</h2>
+      <p>EavelyPro was built by the licensed Florida roofing team behind <a href="https://signatureroofingsolutions.com/" target="_blank" rel="noopener" style="color:#f97316;text-decoration:underline;text-underline-offset:3px;font-weight:600">Signature Roofing Solutions</a> (FL License #CCC1337738), running real jobs every day. No corporate fluff. Just the tools a roofing company actually uses, in one login, at one flat rate.</p>
+      <div class="built-points">
+        <div class="built-point">Field-ready in hours, not weeks of onboarding.</div>
+        <div class="built-point">Works on your phone, up on the roof or in the truck.</div>
+        <div class="built-point">No per-seat fees. Flat rate, unlimited users.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STEPS -->
+<section class="block alt" id="how">
+  <div class="inner">
+    <div class="section-head">
+      <span class="section-label">How It Works</span>
+      <h2 class="section-h">Three Steps.<br>That's It.</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="step-num">01</div><h3>Claim your spot</h3><p>Tap Claim Your Founding Spot and check out securely.</p></div>
+      <div class="step"><div class="step-num">02</div><h3>Run real jobs for 60 days</h3><p>Use EavelyPro on your own leads, estimates, and crews for free.</p></div>
+      <div class="step"><div class="step-num">03</div><h3>Keep Premier at $199/mo</h3><p>Stay on and your founding rate is locked for life. Not for you? Cancel anytime during the trial.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="block" id="faq">
+  <div class="inner">
+    <div class="section-head">
+      <span class="section-label">FAQ</span>
+      <h2 class="section-h">Straight Answers.</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" type="button">What exactly do Founding-10 partners get?<span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">A 60-day free trial, then $199/mo flat for full Premier access, locked for life. Standard Premier is $299/mo.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">What does "locked for life" mean?<span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">As long as you stay subscribed, your founding rate stays $199/mo flat. It does not go up to the standard $299/mo.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">Can I cancel during the trial?<span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Yes. Cancel anytime during the 60-day trial. If you cancel before the trial ends, you are not charged.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">Is there a per-seat fee?<span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Never. Premier is unlimited users. Add your crew, office staff, project managers, and subcontractors. Your monthly bill stays the same.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">Do I still pay for measurement reports?<span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">No. Draw your measurements right on satellite imagery for any US address. Squares, ridge length, and eave length calculate automatically and feed straight into your estimate.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">Does it work on my phone?<span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Yes. Capture photos, update project stages, take measurements, and view estimates from your phone.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">How do I ask a question?<span class="faq-icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Email <a href="mailto:hello@eavelypro.com">hello@eavelypro.com</a> and we'll get right back to you.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="block alt final" id="claim">
+  <div class="inner">
+    <span class="section-label">Founding-10 Roofing Partners</span>
+    <h2 class="section-h">Only 10 Spots.<br>Grab Yours.</h2>
+    <p class="section-sub">60-day free trial, then $199/mo flat lifetime Premier. Cancel anytime during the trial.</p>
+    <div class="hero-ctas">
+      <a href="https://buy.stripe.com/3cI3cvfakaob0wb0tO2Nq00" class="cta-big js-checkout">Claim Your Founding Spot</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <a href="https://eavelypro.com/" class="footer-brand">
+      <img src="/eavelypro-icon-192.png" alt="EavelyPro">
+      <span class="footer-brand-text">EAVELY<em>PRO</em></span>
+    </a>
+    <p class="footer-tagline">The operating system for roofing contractors. One login. Everything it takes to run your business.</p>
+    <div class="footer-links">
+      <a href="mailto:hello@eavelypro.com">hello@eavelypro.com</a>
+      <a href="https://app.forgedashboard.com/PrivacyPolicy">Privacy Policy</a>
+      <a href="https://app.forgedashboard.com/TermsOfService">Terms of Service</a>
+    </div>
+    <span class="footer-copy">&copy; 2026 Diversified Mess LLC d/b/a EavelyPro</span>
+  </div>
+</footer>
+
+<div class="sticky-cta" id="sticky-cta">
+  <a href="https://buy.stripe.com/3cI3cvfakaob0wb0tO2Nq00" class="cta-big js-checkout">Start 60-Day Free Trial</a>
+</div>
+
+<script>
+(function () {
+  var FALLBACK = "mailto:hello@eavelypro.com?subject=Founding-10%20Roofing%20Partner%20spot";
+  var url = (typeof STRIPE_FOUNDING_CHECKOUT_URL === "string" && /^https:\/\//.test(STRIPE_FOUNDING_CHECKOUT_URL))
+    ? STRIPE_FOUNDING_CHECKOUT_URL
+    : FALLBACK;
+  document.querySelectorAll(".js-checkout").forEach(function (a) { a.setAttribute("href", url); });
+
+  document.querySelectorAll(".faq-q").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var item = btn.parentElement;
+      var wasOpen = item.classList.contains("open");
+      document.querySelectorAll(".faq-item.open").forEach(function (i) { i.classList.remove("open"); });
+      if (!wasOpen) item.classList.add("open");
+    });
+  });
+
+  var video = document.getElementById("founding-video");
+  var fallback = document.getElementById("video-fallback");
+  function showFallback() { if (fallback) fallback.hidden = false; if (video) video.style.visibility = "hidden"; }
+  if (video) {
+    video.addEventListener("error", showFallback);
+    var src = video.querySelector("source");
+    if (src) src.addEventListener("error", showFallback);
+  }
+
+  var sticky = document.getElementById("sticky-cta");
+  var hero = document.querySelector(".hero");
+  if (sticky && hero && "IntersectionObserver" in window) {
+    new IntersectionObserver(function (entries) {
+      sticky.classList.toggle("show", !entries[0].isIntersecting);
+    }, { threshold: 0.15 }).observe(hero);
+  }
+})();
+</script>
+</body>
+</html>
